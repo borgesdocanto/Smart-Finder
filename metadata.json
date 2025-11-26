@@ -1,0 +1,5 @@
+{
+  "name": "ZonaProp Smart Finder",
+  "description": "Buscador inteligente de propiedades que agrupa anuncios duplicados de ZonaProp utilizando Gemini Thinking Mode y Google Search.",
+  "requestFramePermissions": []
+}
